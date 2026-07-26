@@ -1,0 +1,6 @@
+{
+  "name": "Smart Library Management System",
+  "description": "Full-stack Library Management System with REST APIs, Book Catalog, Member Directory, Circulation Engine, Fine Tracking, Analytics, and GitHub Academic Suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
